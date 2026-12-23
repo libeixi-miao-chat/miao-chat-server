@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: miao-chat-server
+    region: singapore
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.0"
+      - key: TENCENT_IM_SDKAPPID
+        sync: false
+      - key: TENCENT_IM_SECRET
+        sync: false
+      - key: QINIU_ACCESS_KEY
+        sync: false
+      - key: QINIU_SECRET_KEY
+        sync: false
+      - key: QINIU_BUCKET
+        sync: false
+      - key: QINIU_DOMAIN
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
+      - key: INVITES_JSON
+        sync: false
+      - key: CHAT_GROUP_ID
+        value: miao_friends
+      - key: CHAT_GROUP_NAME
+        value: 朋友聊天

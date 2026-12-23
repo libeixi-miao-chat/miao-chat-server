@@ -1,0 +1,17 @@
+{
+  "name": "miao-chat-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "视频下载喵喵酱聊天功能最小后端：邀请码登录、腾讯云 IM UserSig、七牛上传/下载凭证",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "tls-sig-api-v2": "^1.0.2"
+  }
+}
